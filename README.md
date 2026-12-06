@@ -17,7 +17,7 @@ This is the single main README for the repository. Challenge-specific assets and
 | ROS 2 | Humble |
 | Simulator | F1TENTH / AutoDRIVE |
 | Main language | Python |
-| Controller approach | Reactive driving; implementation details to be confirmed from the submitted source |
+| Controller approach | Disparity Extender, gap selection, speed planning, and lap timer (see submitted source) |
 
 Record the exact simulator version, Ubuntu version, controller revision, and competition configuration for each evaluated run.
 
@@ -76,9 +76,9 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Item | Current status | Location |
 |---|---|---|
 | Catalunya map source | Uploaded as a GIMP project (`.xcf`) | [Map file](challenge_1_static_obstacle/maps/Catalunya_map.xcf) |
-| Map preview | Not present yet; export a PNG for direct browser preview | [Maps folder](challenge_1_static_obstacle/maps/) |
+| Map preview | PNG not present in the GitHub Maps folder at the time of this review | [Maps folder](challenge_1_static_obstacle/maps/) |
 | Simulation video | YouTube link provided | [Watch Challenge 1 video](https://youtu.be/ssw7u7taKQ0) |
-| ROS bag | Re-uploaded by the user; public share link still needs to be added here | [ROS bags folder](challenge_1_static_obstacle/rosbags/) |
+| ROS bag | Google Drive folder link added; reviewer access should be tested in an incognito window | [Open ROS bags on Google Drive](https://drive.google.com/drive/folders/1_Rny1aLaqo3LQSjUIn4rqKoLQ-liZbA4) |
 | Controller source | Uploaded: Disparity Extender + lap timer | [disparity_controller.py](challenge_1_static_obstacle/controller/disparity_controller.py) |
 | Run metrics | Terminal summary transcribed; zero collisions confirmed by the user | [Challenge 1 run results](challenge_1_static_obstacle/results/run_01_results.md) |
 
@@ -107,7 +107,7 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Top speed | **11.82 m/s** |
 | Detailed lap data | [Challenge 1 run results](challenge_1_static_obstacle/results/run_01_results.md) |
 | Video evidence | [YouTube — Challenge 1 simulation](https://youtu.be/ssw7u7taKQ0) |
-| ROS bag evidence | Re-uploaded by the user; public share link still needs to be added to the repository |
+| ROS bag evidence | [Google Drive ROS bags folder](https://drive.google.com/drive/folders/1_Rny1aLaqo3LQSjUIn4rqKoLQ-liZbA4) — access permission not independently verified |
 
 The terminal summary and user confirmation support the recorded 10-lap, zero-collision result. Before labeling the official task **PASS**, make sure the video / ROS bag demonstrates the required 5-static-obstacle configuration and the complete attempt.
 
