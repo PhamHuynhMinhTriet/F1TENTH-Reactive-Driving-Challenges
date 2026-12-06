@@ -7,7 +7,7 @@ A ROS 2-based F1TENTH reactive-driving project for two competition tasks on the 
 
 This is the single main README for the repository. Challenge-specific assets and evidence are stored in their respective folders.
 
-> **Current evidence status:** A Challenge 1 YouTube video link and the Catalunya GIMP project file are present in the repository. The Challenge 1 rosbag reference currently points to a private Gmail inbox URL, not a publicly accessible download. No Challenge 1 performance metrics or Challenge 2 results are claimed until the corresponding evidence can be inspected.
+> **Current evidence status:** Challenge 1 controller source, video link, Catalunya GIMP project file, and a user-reported 10-lap / zero-collision result summary are recorded. The user has re-uploaded the ROS bag, but its public share link has not yet been added to this repository. The PNG map preview is pending. Challenge 2 results are not yet available.
 
 ## 1. Project overview
 
@@ -78,11 +78,11 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Catalunya map source | Uploaded as a GIMP project (`.xcf`) | [Map file](challenge_1_static_obstacle/maps/Catalunya_map.xcf) |
 | Map preview | Not present yet; export a PNG for direct browser preview | [Maps folder](challenge_1_static_obstacle/maps/) |
 | Simulation video | YouTube link provided | [Watch Challenge 1 video](https://youtu.be/ssw7u7taKQ0) |
-| ROS bag | A reference text file exists, but it points to a private Gmail inbox URL; this is not a usable public evidence link | [ROS bags folder](challenge_1_static_obstacle/rosbags/) |
+| ROS bag | Re-uploaded by the user; public share link still needs to be added here | [ROS bags folder](challenge_1_static_obstacle/rosbags/) |
 | Controller source | Uploaded: Disparity Extender + lap timer | [disparity_controller.py](challenge_1_static_obstacle/controller/disparity_controller.py) |
-| Run metrics | Not yet independently verified | [Results folder](challenge_1_static_obstacle/results/) |
+| Run metrics | Terminal summary transcribed; zero collisions confirmed by the user | [Challenge 1 run results](challenge_1_static_obstacle/results/run_01_results.md) |
 
-**Important:** The video link is recorded as submitted evidence, but its contents have not been independently inspected here. The presence of a video link does not establish that the 10-lap requirement was completed or that the run was collision-free.
+**Evidence note:** The terminal output supplied by the user reports 10 completed laps. The user confirmed zero collisions for this run. The video and ROS bag should be retained to let the instructor independently review the attempt.
 
 ### Test procedure
 
@@ -95,19 +95,21 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 
 ### Results — Challenge 1
 
-| Metric | Verified result |
+| Metric | Recorded result |
 |---|---|
 | Track | Catalunya |
-| Static obstacles | 5 (task configuration) |
-| Required consecutive laps | 10 |
-| Laps completed | **Pending video / rosbag review** |
-| Collisions during the attempt | **Pending video / rosbag review** |
-| 10 consecutive collision-free laps achieved | **Not yet verified** |
-| Best lap time | **Not provided / not verified** |
+| Static obstacles | 5 required by the task; exact setup in this run still needs evidence confirmation |
+| Required laps | 10 |
+| Laps in terminal summary | **10** |
+| Collisions during the attempt | **0 (confirmed by the user)** |
+| Best lap | **40.749 s (Round 5)** |
+| Mean lap time | **41.170 s** |
+| Top speed | **11.82 m/s** |
+| Detailed lap data | [Challenge 1 run results](challenge_1_static_obstacle/results/run_01_results.md) |
 | Video evidence | [YouTube — Challenge 1 simulation](https://youtu.be/ssw7u7taKQ0) |
-| ROS bag evidence | **Not yet accessible to reviewers** |
+| ROS bag evidence | Re-uploaded by the user; public share link still needs to be added to the repository |
 
-The result must only be marked **PASS** after the full attempt confirms 10 consecutive laps without collision. If the run does not satisfy the requirement, report the actual lap count and collision outcome rather than marking it as successful.
+The terminal summary and user confirmation support the recorded 10-lap, zero-collision result. Before labeling the official task **PASS**, make sure the video / ROS bag demonstrates the required 5-static-obstacle configuration and the complete attempt.
 
 ## 5. Challenge 2 — Dynamic Obstacles
 
