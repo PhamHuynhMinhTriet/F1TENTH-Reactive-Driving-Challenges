@@ -2,21 +2,21 @@
 
 ## Objective
 
-Configure the assigned F1TENTH track with **5 static obstacles** and complete **10 consecutive laps without collision**, subject to the instructor's official competition rules.
+Configure the **Catalunya track** with **5 static obstacles** and complete **10 consecutive laps without collision**, subject to the instructor's official competition rules.
 
 ## Implementation
 
 | Item | Status |
 |---|---|
+| Assigned track | Catalunya |
 | Reactive controller source | Pending |
 | Static obstacle map / configuration | Pending |
 | Verified launch command | Pending |
 | Controller parameters | Pending |
-| Assigned track | Pending verification |
 
 ## Test procedure
 
-1. Start the simulator with the correct assigned track and the five static obstacles.
+1. Start the simulator on Catalunya with the five static obstacles.
 2. Start the ego vehicle and the Challenge 1 controller.
 3. Verify that the LiDAR scan and drive command topics are active.
 4. Run the complete attempt and monitor lap count and collision status.
