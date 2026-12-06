@@ -33,7 +33,9 @@ F1TENTH-Reactive-Driving-Challenges/
 │   ├── maps/
 │   ├── videos/
 │   ├── rosbags/
-│   └── results/
+│   ├── results/
+│   └── controller/
+│       └── disparity_controller.py
 ├── challenge_2_dynamic_obstacle/
 │   ├── maps/
 │   ├── videos/
@@ -44,7 +46,7 @@ F1TENTH-Reactive-Driving-Challenges/
 
 ## 3. Shared system and controller
 
-Shared code and configuration belong in `common/`. The following information should be documented alongside the controller source:
+Challenge 1's submitted controller is stored in `challenge_1_static_obstacle/controller/`. Keep genuinely reusable code in `common/`. The following information should be documented alongside the controller source:
 
 - ROS 2 workspace setup and build instructions
 - Simulator version and launch procedure
@@ -77,7 +79,7 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Map preview | Not present yet; export a PNG for direct browser preview | [Maps folder](challenge_1_static_obstacle/maps/) |
 | Simulation video | YouTube link provided | [Watch Challenge 1 video](https://youtu.be/ssw7u7taKQ0) |
 | ROS bag | A reference text file exists, but it points to a private Gmail inbox URL; this is not a usable public evidence link | [ROS bags folder](challenge_1_static_obstacle/rosbags/) |
-| Controller source | Not present in the current repository tree | [Shared controller folder](common/controller/) |
+| Controller source | Uploaded: Disparity Extender + lap timer | [disparity_controller.py](challenge_1_static_obstacle/controller/disparity_controller.py) |
 | Run metrics | Not yet independently verified | [Results folder](challenge_1_static_obstacle/results/) |
 
 **Important:** The video link is recorded as submitted evidence, but its contents have not been independently inspected here. The presence of a video link does not establish that the 10-lap requirement was completed or that the run was collision-free.
