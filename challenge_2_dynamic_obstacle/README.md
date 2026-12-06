@@ -2,7 +2,7 @@
 
 ## Objective
 
-Test the ego vehicle against **3 additional vehicles** acting as dynamic obstacles. The initial arrangement is described in the course notes as consecutive vehicles with **5 m spacing**, with the ego vehicle starting behind them. The ego vehicle must overtake the other vehicles and complete the required **10 consecutive laps without collision**, subject to the instructor's official rules.
+Test the ego vehicle on the **Catalunya track** against **3 additional vehicles** acting as dynamic obstacles. The initial arrangement is described in the course notes as consecutive vehicles with **5 m spacing**, with the ego vehicle starting behind them. The ego vehicle must overtake the other vehicles and complete the required **10 consecutive laps without collision**, subject to the instructor's official rules.
 
 > Confirm whether the 10-lap and collision-free requirement applies to every vehicle or specifically to the ego vehicle using the latest instructor handout. This README deliberately does not assume an interpretation beyond the available course notes.
 
@@ -10,6 +10,7 @@ Test the ego vehicle against **3 additional vehicles** acting as dynamic obstacl
 
 | Item | Status |
 |---|---|
+| Assigned track | Catalunya |
 | Dynamic-obstacle controller source | Pending |
 | Opponent vehicle topics / namespaces | Pending verification |
 | Initial vehicle positions | Pending verification |
@@ -29,7 +30,7 @@ Test the ego vehicle against **3 additional vehicles** acting as dynamic obstacl
 
 ## Test procedure
 
-1. Launch the assigned track and all required vehicles.
+1. Launch Catalunya and all required vehicles.
 2. Set up the initial vehicle positions and spacing according to the official task.
 3. Start the ego controller and verify all required topics.
 4. Observe and record each overtake, lap completion, and any collision.
