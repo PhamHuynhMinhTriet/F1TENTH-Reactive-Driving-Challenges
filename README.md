@@ -1,17 +1,15 @@
 # F1TENTH Reactive Driving Challenges
 
-A ROS 2-based F1TENTH reactive-driving project for two competition tasks on the **Catalunya track**.
+A ROS 2-based F1TENTH reactive-driving project for two competition tasks on the **Catalunya track**:
 
-- **Challenge 1 — Static Obstacle**
-- **Challenge 2 — Dynamic Obstacle**
+- **Challenge 1 — Static Obstacles**
+- **Challenge 2 — Dynamic Obstacles**
 
-This is the **single main README** for the entire repository. Challenge folders contain the corresponding maps, source code, videos, rosbags, and result evidence.
+This is the single main README for the repository. Challenge-specific assets and evidence are stored in their respective folders.
 
-> **Project status:** The Challenge 1 static-obstacle map has been added according to the project progress. Videos, rosbags, controller source, verified launch commands, parameters, and validated results still need to be added or checked. No unverified performance result is claimed.
+> **Current evidence status:** A Challenge 1 YouTube video link and the Catalunya GIMP project file are present in the repository. The Challenge 1 rosbag reference currently points to a private Gmail inbox URL, not a publicly accessible download. No Challenge 1 performance metrics or Challenge 2 results are claimed until the corresponding evidence can be inspected.
 
 ## 1. Project overview
-
-The goal is to develop and evaluate a reactive controller for an F1TENTH vehicle in the simulator, then test it in two obstacle scenarios.
 
 | Item | Configuration |
 |---|---|
@@ -19,9 +17,9 @@ The goal is to develop and evaluate a reactive controller for an F1TENTH vehicle
 | ROS 2 | Humble |
 | Simulator | F1TENTH / AutoDRIVE |
 | Main language | Python |
-| Controller approach | Reactive driving; final implementation details to be documented |
+| Controller approach | Reactive driving; implementation details to be confirmed from the submitted source |
 
-Record the exact simulator version, Ubuntu version, and competition configuration used for each official run.
+Record the exact simulator version, Ubuntu version, controller revision, and competition configuration for each evaluated run.
 
 ## 2. Repository structure
 
@@ -46,7 +44,7 @@ F1TENTH-Reactive-Driving-Challenges/
 
 ## 3. Shared system and controller
 
-Shared code and configuration belong in `common/`. The final documentation should include:
+Shared code and configuration belong in `common/`. The following information should be documented alongside the controller source:
 
 - ROS 2 workspace setup and build instructions
 - Simulator version and launch procedure
@@ -55,7 +53,7 @@ Shared code and configuration belong in `common/`. The final documentation shoul
 - Controller parameters and their meanings
 - Lap-counting and collision-detection method
 
-Verify topic names in the active simulator before running. Useful inspection commands include:
+Verify topic names in the active simulator before running:
 
 ```bash
 ros2 topic list
@@ -63,69 +61,72 @@ ros2 topic info /scan
 ros2 topic info /drive
 ```
 
-The topic names above are examples to check, not a guarantee that every launch uses those exact names.
+The topic names above are examples to inspect; confirm the actual topics in the running simulator.
 
-## 4. Challenge 1 — Static Obstacle
+## 4. Challenge 1 — Static Obstacles
 
 ### Objective
 
-Configure the **Catalunya track with 5 static obstacles** and complete **10 consecutive laps without collision**, subject to the instructor's official competition rules.
+Run on the **Catalunya track with 5 static obstacles** and complete **10 consecutive laps without collision**, subject to the instructor's official competition rules.
 
-### Implementation and assets
+### Submitted assets
 
-| Item | Status |
-|---|---|
-| Assigned track | Catalunya |
-| Static-obstacle map | **Uploaded** — see [maps folder](challenge_1_static_obstacle/maps/) |
-| Test video | Upload pending — see [videos folder](challenge_1_static_obstacle/videos/) |
-| ROS bag | Available locally; upload or external link pending |
-| Known local ROS bag directory | `~/race/bags/f1tenth_static_01/` |
-| Reactive-controller source | To be added |
-| Verified launch command | To be documented |
-| Controller parameters | To be documented |
+| Item | Current status | Location |
+|---|---|---|
+| Catalunya map source | Uploaded as a GIMP project (`.xcf`) | [Map file](challenge_1_static_obstacle/maps/Catalunya_map.xcf) |
+| Map preview | Not present yet; export a PNG for direct browser preview | [Maps folder](challenge_1_static_obstacle/maps/) |
+| Simulation video | YouTube link provided | [Watch Challenge 1 video](https://youtu.be/ssw7u7taKQ0) |
+| ROS bag | A reference text file exists, but it points to a private Gmail inbox URL; this is not a usable public evidence link | [ROS bags folder](challenge_1_static_obstacle/rosbags/) |
+| Controller source | Not present in the current repository tree | [Shared controller folder](common/controller/) |
+| Run metrics | Not yet independently verified | [Results folder](challenge_1_static_obstacle/results/) |
 
-The local ROS bag is identified as `f1tenth_static_01`. Check its size before committing it to GitHub. For a large recording, use Git LFS or an approved external storage link.
+**Important:** The video link is recorded as submitted evidence, but its contents have not been independently inspected here. The presence of a video link does not establish that the 10-lap requirement was completed or that the run was collision-free.
 
 ### Test procedure
 
 1. Start the Catalunya simulator with the five static obstacles.
 2. Start the ego vehicle and the Challenge 1 controller.
-3. Verify that the required LiDAR and drive-command topics are active.
-4. Run the complete attempt and monitor lap count and collision status.
-5. Preserve the video and rosbag corresponding to that exact attempt.
-6. Record the controller Git commit and configuration used.
+3. Verify the required LiDAR and drive-command topics.
+4. Run the attempt while monitoring lap count and collision status.
+5. Save the video and rosbag from the same attempt.
+6. Record the controller Git commit, launch command, and parameter values.
 
-### Results
+### Results — Challenge 1
 
-| Run | Git commit | Laps completed | Collision-free? | Best lap time | Evidence |
-|---|---|---:|---|---:|---|
-| Pending verification | — | — | — | — | Video / rosbag pending upload |
+| Metric | Verified result |
+|---|---|
+| Track | Catalunya |
+| Static obstacles | 5 (task configuration) |
+| Required consecutive laps | 10 |
+| Laps completed | **Pending video / rosbag review** |
+| Collisions during the attempt | **Pending video / rosbag review** |
+| 10 consecutive collision-free laps achieved | **Not yet verified** |
+| Best lap time | **Not provided / not verified** |
+| Video evidence | [YouTube — Challenge 1 simulation](https://youtu.be/ssw7u7taKQ0) |
+| ROS bag evidence | **Not yet accessible to reviewers** |
 
-Having a map, video, or rosbag does not by itself prove a 10/10 collision-free result. Enter final lap counts and times only after checking the recording and run log.
+The result must only be marked **PASS** after the full attempt confirms 10 consecutive laps without collision. If the run does not satisfy the requirement, report the actual lap count and collision outcome rather than marking it as successful.
 
-## 5. Challenge 2 — Dynamic Obstacle
+## 5. Challenge 2 — Dynamic Obstacles
 
 ### Objective
 
-Test the ego vehicle on the **Catalunya track** with **3 additional vehicles** acting as dynamic obstacles. The available task description indicates that the vehicles are arranged consecutively with **5 m spacing**, with the ego vehicle starting behind them, and that the ego vehicle must overtake them.
+Test the ego vehicle on the **Catalunya track** with **3 additional vehicles** acting as dynamic obstacles. The task description available for this project indicates a consecutive vehicle arrangement with **5 m spacing**, with the ego vehicle starting behind the other vehicles and required to overtake them.
 
-The exact 10-lap, collision, and vehicle-completion conditions must be checked against the instructor's official competition rules before recording the final result.
+Confirm all exact lap, collision, and overtaking conditions against the instructor's official handout before treating a run as an official result.
 
-### Implementation and assets
+### Submitted assets and implementation status
 
-| Item | Status |
+| Item | Current status |
 |---|---|
-| Assigned track | Catalunya |
-| Three dynamic-obstacle vehicles | Required; setup to be verified |
-| Initial spacing | 5 m, subject to official task confirmation |
-| Opponent topics / namespaces | To be verified |
-| Overtaking logic | To be documented |
-| Dynamic-obstacle controller source | To be added |
-| Map / simulator configuration | To be documented |
-| Test video | Pending |
-| ROS bag | Pending |
-| Verified launch command | To be documented |
-| Controller parameters | To be documented |
+| Track | Catalunya |
+| Dynamic obstacle vehicles | 3 required; test evidence not present in the repository |
+| Initial spacing | 5 m according to the available task description; confirm with official handout |
+| Overtaking controller source | Not present in the current repository tree |
+| Map / simulator configuration | Not uploaded |
+| Test video | Not uploaded |
+| ROS bag | Not uploaded |
+| Run metrics | Not available |
 
 ### Controller behavior to document
 
@@ -140,38 +141,49 @@ The exact 10-lap, collision, and vehicle-completion conditions must be checked a
 ### Test procedure
 
 1. Launch Catalunya and all required vehicles.
-2. Set up the initial vehicle positions and spacing according to the official task.
+2. Set up the initial positions and spacing according to the official task.
 3. Start the ego controller and verify the required topics.
-4. Observe and record overtakes, lap completion, and collisions.
+4. Record overtakes, lap completion, and collision events.
 5. Save video and rosbag evidence for the attempt.
 6. Record the exact controller revision and simulator configuration.
 
-### Results
+### Results — Challenge 2
 
-| Run | Git commit | Laps completed | Overtakes completed | Collision-free? | Best lap time | Evidence |
-|---|---|---:|---:|---|---:|---|
-| Pending verification | — | — | — | — | — | Pending |
+| Metric | Verified result |
+|---|---|
+| Track | Catalunya |
+| Dynamic obstacle vehicles | 3 required |
+| Initial spacing | 5 m (subject to official handout confirmation) |
+| Overtakes completed | **Pending test evidence** |
+| Laps completed | **Pending test evidence** |
+| Collisions during the attempt | **Pending test evidence** |
+| Best lap time | **Not provided / not verified** |
+| Overall result | **Not yet tested / not verified** |
 
-No successful result is claimed until the run has been completed and checked against the official rules.
+No successful Challenge 2 result is claimed until the run has been recorded and checked against the official rules.
 
 ## 6. Evidence and reproducibility
 
-For every recorded attempt, preserve:
+For every official attempt, preserve:
 
-- Video of the complete run
-- ROS bag and its topic information
+- Video showing the complete run
+- ROS bag from the same attempt, with topic information
 - Map and obstacle configuration
 - Controller source revision / Git commit
 - Exact launch command and parameter values
-- Lap count, collision status, and measured lap times
-- Screenshots or logs that support the reported result
+- Lap count, collision status, overtaking count (for Challenge 2), and measured lap times
+- Logs or screenshots supporting the reported metrics
 
-Large videos and ROS bag files may exceed GitHub's normal file-size limits. If hosted externally, add a stable shareable link in the relevant challenge section or folder and ensure the instructor has permission to view it.
+For ROS bags and videos that are too large for normal GitHub uploads, use Git LFS or a shareable cloud-storage link. Check that the instructor can open the link without signing in to a private account.
 
-## 7. Results policy
+## 7. Result reporting rules
 
-Only report values that are supported by the actual run, video, rosbag, or logs. Use **Pending** for anything not yet measured or verified. Do not treat a successful build or the presence of evidence files as proof that a competition objective has been achieved.
+- Use **PASS** only when every required condition is supported by the submitted evidence.
+- Report actual lap counts and collision events; do not infer success from a video title or a file being present.
+- Keep Challenge 1 and Challenge 2 results separate.
+- Record the run date, controller commit, and parameters for reproducibility.
+- Use **Pending verification** when evidence is missing, private, incomplete, or has not yet been reviewed.
 
 ## 8. References
 
-The instructor's latest project handout and competition rules take precedence over any summary in this README.
+The instructor's latest project handout and official competition rules take precedence over this README.
