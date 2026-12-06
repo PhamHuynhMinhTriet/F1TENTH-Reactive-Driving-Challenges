@@ -1,6 +1,6 @@
 # Common Documentation
 
-Shared material used by both challenge folders.
+Shared material used by both challenges on the **Catalunya track**.
 
 ## Planned contents
 
@@ -14,11 +14,11 @@ Shared material used by both challenge folders.
 
 | Item | Value |
 |---|---|
+| Track | Catalunya |
 | ROS 2 distribution | Humble |
 | Simulator | F1TENTH / AutoDRIVE — exact version pending |
 | Operating system | Ubuntu — version pending |
 | Python version | Pending |
-| Assigned track | Pending verification |
 
 ## Notes
 
