@@ -65,7 +65,9 @@ ros2 topic info /drive
 
 The topic names above are examples to inspect; confirm the actual topics in the running simulator.
 
-## 4. Challenge 1 — Static Obstacles\n\nFor the dedicated setup, controller notes, per-lap results, and evidence checklist, see the [Challenge 1 README](challenge_1_static_obstacle/README.md).
+## 4. Challenge 1 — Static Obstacles
+
+For the dedicated setup, controller notes, per-lap results, and evidence checklist, see the [Challenge 1 README](challenge_1_static_obstacle/README.md).
 
 ### Objective
 
@@ -110,7 +112,9 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 
 
 
-## 5. Challenge 2 — Dynamic Obstacles\n\nFor the dedicated setup, controller notes, per-car results, and evidence checklist, see the [Challenge 2 README](challenge_2_dynamic_obstacle/README.md).
+## 5. Challenge 2 — Dynamic Obstacles
+
+For the dedicated setup, controller notes, per-car results, and evidence checklist, see the [Challenge 2 README](challenge_2_dynamic_obstacle/README.md).
 
 ### Objective
 
