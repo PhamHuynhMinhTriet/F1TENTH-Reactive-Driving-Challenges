@@ -55,7 +55,7 @@ A terminal screenshot supplied by the user showing the four-car race summary. Th
 | 4 | 84.120 | 5.00 | 5.00 |
 | 5 | 84.120 | 5.00 | 5.00 |
 | 6 | 84.130 | 5.00 | 5.00 |
-| 7 | 84.119 | 5.00 | 5.00 |
+| 7 | 84.132 | 5.00 | 5.00 |
 | 8 | 84.132 | 5.00 | 5.00 |
 | 9 | 84.119 | 5.00 | 5.00 |
 | 10 | 84.130 | 5.00 | 5.00 |
@@ -84,15 +84,32 @@ A terminal screenshot supplied by the user showing the four-car race summary. Th
 - Top speed shown: **5.00 m/s** for each displayed lap
 - Status shown: **COMPLETED**
 
+## Opponent simulator configuration
+
+The three opponent vehicles in this run were configured through the F1TENTH Gym ROS bridge. The exact YAML configuration is archived at [../config/sim.yaml](../config/sim.yaml).
+
+| Parameter | Configured value | Meaning |
+|---|---:|---|
+| Number of agents | 4 | One Ego plus three opponents. |
+| Opponent start indices | [144, 294, 444] | Initial waypoint indices for Opponents 1–3. |
+| Shared opponent speed | **5.0 m/s (18.0 km/h)** | Same requested speed for all three opponents. |
+| Pure Pursuit lookahead | 1.5 m | Lookahead distance for opponent steering. |
+| Wheelbase | 0.3302 m | Wheelbase used in steering calculation. |
+| Maximum steering angle | 0.4189 rad (about 24°) | Steering clamp. |
+
+In the bridge implementation, each opponent's steering angle is computed by Pure Pursuit and the speed command is taken from the shared opponent_speed parameter. Thus, the three opponents do not have individually tuned speed values in this configuration. The 5.00 m/s values in the lap summary are consistent with this setting.
+
+The YAML file preserves the original machine-specific absolute paths for the Catalunya map and waypoint CSV. Those two paths must be updated when using the configuration on another computer.
+
 ## Track length and average-speed calculation
 
 ### Catalunya track length
 
 The one-lap distance was calculated from the repository's Catalunya centerline waypoint file:
 
-- Source: `F1Tenth-Repository/src/waypoints/catalunya_centerline.csv`
+- Source: F1Tenth-Repository/src/waypoints/catalunya_centerline.csv
 - Number of centerline points: 7,684
-- Sum of distances between consecutive `(x, y)` points: 499.114 m
+- Sum of distances between consecutive (x, y) points: 499.114 m
 - Closing segment from the final point back to the first point: 0.085 m
 - **Calculated closed-loop centerline length: 499.200 m per lap**
 
@@ -100,11 +117,11 @@ The one-lap distance was calculated from the repository's Catalunya centerline w
 
 The average speed is calculated using the centerline lap distance and the arithmetic mean of the 10 recorded Ego lap times:
 
-`Average speed = (10 × lap distance) / (10-lap total time)`
+Average speed = (10 × lap distance) / (10-lap total time)
 
 Equivalently, because the reported mean lap time is the arithmetic mean:
 
-`Average speed = 499.200 m / mean Ego lap time`
+Average speed = 499.200 m / mean Ego lap time
 
 | Metric | Value |
 |---|---:|
@@ -114,4 +131,3 @@ Equivalently, because the reported mean lap time is the arithmetic mean:
 | **Calculated Ego average speed** | **7.33 m/s (26.39 km/h)** |
 
 This is a calculated average based on the centerline distance, not a directly measured odometry-average speed. It assumes each completed Ego lap corresponds to one traversal of the centerline length.
-
