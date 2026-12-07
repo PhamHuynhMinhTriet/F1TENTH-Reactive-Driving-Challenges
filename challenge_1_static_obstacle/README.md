@@ -27,7 +27,7 @@ The five-obstacle count and zero-collision requirement are the task requirements
 | `controller/disparity_controller.py` | Uploaded reactive controller source |
 | `maps/Catalunya_map.xcf` | Catalunya map project file |
 | `maps/` | Map assets and previews |
-| `results/run_01_results.md` | Per-lap statistics, parameters, and evidence notes |
+| `results/results1.md` | Per-lap statistics, parameters, and evidence notes |
 | `videos/` | Challenge 1 simulation video reference |
 | `rosbags/` | ROS 2 bag evidence location |
 
@@ -39,7 +39,7 @@ The run-results record also contains a reported command/parameter set for `fast_
 
 ## 5. Run 01 — recorded results
 
-The user-provided terminal summary was transcribed into [run_01_results.md](results/run_01_results.md).
+The user-provided terminal summary was transcribed into [results1.md](results/results1.md).
 
 | Metric | Recorded result |
 |---|---:|
@@ -65,12 +65,23 @@ The user-provided terminal summary was transcribed into [run_01_results.md](resu
 | 9 | 41.060 | 11.82 | 5.50 |
 | 10 | 41.700 | 11.82 | 2.00 |
 
+### Calculated track length and Ego average speed
+
+The Catalunya centerline file contains 7,684 points. Summing the Euclidean distances between consecutive points (499.114 m) and adding the closing segment (0.085 m) gives a **closed-loop centerline length of 499.200 m per lap**.
+
+Using the 10-lap mean time of 41.170 s:
+
+- Total distance for 10 laps: 4,992.000 m
+- **Calculated Ego average speed: 12.13 m/s (43.65 km/h)**
+
+The calculation uses `average speed = 499.200 m / mean lap time`. The CSV coordinates are already in meters; the map pixel resolution is not applied again. This is a calculated centerline-based average, not a direct odometry measurement. See [detailed calculation and results](results/results1.md).
+
 ## 6. Evidence
 
 - **Simulation video:** [Watch Challenge 1 run](https://youtu.be/ssw7u7taKQ0)
 - **ROS bag:** [Open the Google Drive folder](https://drive.google.com/drive/folders/1_Rny1aLaqo3LQSjUIn4rqKoLQ-liZbA4)
 - **Map source:** [Catalunya_map.xcf](maps/Catalunya_map.xcf)
-- **Detailed results:** [Run 01 results](results/run_01_results.md)
+- **Detailed results:** [Run 01 results](results/results1.md)
 
 The Drive folder's contents and reviewer permissions have not been independently verified. The video and bag should correspond to the same evaluated attempt.
 
