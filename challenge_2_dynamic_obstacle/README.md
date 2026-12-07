@@ -51,3 +51,25 @@ Large ROS bag files should remain in cloud storage or Git LFS rather than being 
 ## Status
 
 **Four-car lap summary documented — not yet marked PASS.** The two screenshots together show all four vehicles completing 10/10 laps. They do not establish collision status, initial spacing, or overtaking events.
+## Controller source
+
+The submitted four-car monitoring and Ego reactive-driving controller is stored at [`controller/dangoknhat.py`](controller/dangoknhat.py). It implements a Disparity Extender reactive controller for the Ego vehicle and independent lap timers for Ego plus three opponent odometry streams.
+
+### ROS 2 interfaces
+
+- Subscribes to `/scan` for Ego reactive driving.
+- Subscribes to `/ego_racecar/odom`, `/opp_racecar/odom`, `/opp2_racecar/odom`, and `/opp3_racecar/odom` for per-car lap timing and speed statistics.
+- Publishes Ackermann drive commands to `/drive` for Ego only.
+
+### Run
+
+From a ROS 2 Humble environment with the required packages installed and the simulator topics active:
+
+```bash
+source /opt/ros/humble/setup.bash
+python3 controller/dangoknhat.py
+```
+
+The script's default target is 10 laps per car. Its default Ego maximum speed is 6.0 m/s. Check the simulator topic names and parameters before running. The opponent odometry subscriptions monitor the opponent cars; this script does not publish control commands for those opponents.
+
+The uploaded source passed a Python syntax compilation check. This confirms syntax only, not a full simulator run or collision-free performance.
