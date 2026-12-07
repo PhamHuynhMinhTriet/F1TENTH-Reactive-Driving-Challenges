@@ -9,7 +9,7 @@ Evaluate the ego vehicle on the Catalunya track with three additional vehicles a
 | Asset | Location / link | Notes |
 |---|---|---|
 | Catalunya track map preview | [Catalunya map](maps/Catalunya_map.webp) | Track reference image supplied for this challenge. |
-| Race summary screenshot | [Four-car race summary](screenshots/challenge2_four_car_race_summary.png) | Terminal screenshot; visible portion contains Ego, Opponent 1, and Opponent 2. Opponent 3 is below the visible terminal area. |
+| Race summary screenshot — upper section | [Four-car race summary (Ego, Opponent 1, Opponent 2)](screenshots/challenge2_four_car_race_summary.png) | Shows Ego, Opponent 1, and Opponent 2. |\n| Race summary screenshot — lower section | [Opponent 3 summary](screenshots/challenge2_opponent3_summary.jpg) | Shows Opponent 3 completing 10/10 laps. |
 | Reference / demonstration video | [YouTube video](https://youtu.be/YPHi864jd_c) | User-provided reference link. Do not treat this as a recording of the user's own evaluated run unless verified. |
 | ROS bag / supporting files | [Google Drive folder](https://drive.google.com/drive/folders/16x1dm8bYM-IT3xf_W5HoMsvuB2cmCxTc?hl=vi) | User-provided folder. Reviewer access and its contents still need to be checked. |
 
@@ -39,7 +39,7 @@ See [run 01 results](results/run_01_results.md) for the transcription and eviden
 
 ## Evidence still required before claiming a complete Challenge 2 pass
 
-- A screenshot showing the full summary, including Opponent 3.
+- Keep both screenshots together: the upper screenshot shows Ego and Opponents 1–2; the lower screenshot shows Opponent 3.
 - A video of the user's own complete evaluated run, if the linked YouTube video is only a reference.
 - A ROS bag from the same run, with relevant scan, drive, and all four odometry topics.
 - Evidence of the initial vehicle spacing and the required overtaking behavior.
@@ -50,4 +50,4 @@ Large ROS bag files should remain in cloud storage or Git LFS rather than being 
 
 ## Status
 
-**Partially documented — not yet marked PASS.** The screenshot supports the visible lap-time figures above, but does not show Opponent 3, collision status, or overtaking events.
+**Four-car lap summary documented — not yet marked PASS.** The two screenshots together show all four vehicles completing 10/10 laps. They do not establish collision status, initial spacing, or overtaking events.
