@@ -48,10 +48,7 @@ See [Run 01 results](results/run_01_results.md) for the full per-lap tables and 
 
 Large ROS bag files should remain in cloud storage or Git LFS rather than being committed as ordinary Git blobs. Verify that the instructor can access the shared Drive folder without requesting private permissions.
 
-## 6. Evidence status
-
-**Four-car lap summary documented — not yet marked PASS.** The two screenshots together show all four vehicles completing 10/10 laps. They do not establish collision status, initial spacing, or overtaking events.
-## 7. Controller source and overview
+## 6. Controller source and overview
 
 The submitted four-car monitoring and Ego reactive-driving controller is stored at [`controller/dangoknhat.py`](controller/dangoknhat.py). It implements a Disparity Extender reactive controller for the Ego vehicle and independent lap timers for Ego plus three opponent odometry streams.
 
