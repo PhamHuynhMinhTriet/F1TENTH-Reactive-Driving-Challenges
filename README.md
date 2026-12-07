@@ -7,7 +7,7 @@ A ROS 2-based F1TENTH reactive-driving project for two competition tasks on the 
 
 This is the single main README for the repository. Challenge-specific assets and evidence are stored in their respective folders.
 
-> **Current evidence status:** Challenge 1 evidence is documented in its folder. Challenge 2 now has a dedicated README and a transcribed partial terminal result summary. The supplied Challenge 2 screenshot visibly confirms 10/10 laps for Ego, Opponent 1, and Opponent 2; Opponent 3 is not visible. The user-provided Drive folder and YouTube reference are linked from the Challenge 2 README. Map preview and screenshot binary assets still need to be committed to their referenced paths.
+> **Current evidence status:** Challenge 1 evidence is documented in its folder. Challenge 2 now has a dedicated README and a transcribed partial terminal result summary. The two supplied Challenge 2 screenshots together confirm 10/10 laps for Ego and all three opponents. The user-provided Drive folder and YouTube reference are linked from the Challenge 2 README. Map preview and screenshot binary assets are being added to their referenced paths.
 
 ## 1. Project overview
 
@@ -139,7 +139,7 @@ The supplied terminal screenshot visibly reports:
 | Opponent 2 | **10/10** | **84.124 s** |
 | Opponent 3 | Not visible | Not verified |
 
-Ego's best lap in the screenshot is **67.380 s (Lap 9)**. The screenshot does not show collision status, overtaking count, or the Opponent 3 summary. Therefore, this is **partial evidence**, not a verified official PASS.
+Ego's best lap in the screenshot is **67.380 s (Lap 9)**. The two screenshots document all four cars completing 10 laps, but do not show collision status, initial 5 m spacing, or overtaking count. Therefore, the official result remains **pending full task verification**.
 
 See the [detailed Challenge 2 results](challenge_2_dynamic_obstacle/results/run_01_results.md) and [Challenge 2 README](challenge_2_dynamic_obstacle/README.md).
 
