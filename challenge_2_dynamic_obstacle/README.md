@@ -12,6 +12,7 @@ Evaluate the ego vehicle on the Catalunya track with three additional vehicles a
 | Race summary screenshot — upper section | [Four-car race summary (Ego, Opponent 1, Opponent 2)](screenshots/challenge2_four_car_race_summary.png) | Shows Ego, Opponent 1, and Opponent 2. |
 | Race summary screenshot — lower section | [Opponent 3 summary](screenshots/challenge2_opponent3_summary.jpg) | Shows Opponent 3 completing 10/10 laps. |
 | Reference / demonstration video | [YouTube video](https://youtu.be/YPHi864jd_c) | User-provided reference link. Do not treat this as a recording of the user's own evaluated run unless verified. |
+| Challenge 2 Zoom recording | [Watch the Zoom video on YouTube](https://www.youtube.com/watch?v=T3NmwWFNOzQ) | User-provided recording link. |
 | ROS bag / supporting files | [Google Drive folder](https://drive.google.com/drive/folders/16x1dm8bYM-IT3xf_W5HoMsvuB2cmCxTc?hl=vi) | User-provided folder. Reviewer access and its contents still need to be checked. |
 
 ## 3. Telemetry topics
