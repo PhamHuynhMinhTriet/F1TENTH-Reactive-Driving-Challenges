@@ -36,7 +36,18 @@ The two supplied terminal screenshots together show all four vehicles completing
 - Opponent 2: average lap 84.124 s.
 - Opponent 3: average lap 84.125 s.
 
-See [Run 01 results](results/run_01_results.md) for the full per-lap tables and evidence limitations.
+See [Run 01 results](results/results2.md) for the full per-lap tables and evidence limitations.
+
+### Calculated track length and Ego average speed
+
+The Catalunya centerline file contains 7,684 points. Summing the Euclidean distances between consecutive points (499.114 m) and adding the closing segment (0.085 m) gives a **closed-loop centerline length of 499.200 m per lap**.
+
+Using the 10-lap Ego mean time of 68.089 s:
+
+- Total Ego distance for 10 laps: 4,992.000 m
+- **Calculated Ego average speed: 7.33 m/s (26.39 km/h)**
+
+The calculation uses `average speed = 499.200 m / mean Ego lap time`. The CSV coordinates are already in meters; the map pixel resolution is not applied again. This is a calculated centerline-based average, not a direct odometry measurement. See [detailed calculation and results](results/results2.md).
 
 ## 5. Evidence
 
