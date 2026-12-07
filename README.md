@@ -5,7 +5,7 @@ A ROS 2-based F1TENTH reactive-driving project for two competition tasks on the 
 - **Challenge 1 — Static Obstacles**
 - **Challenge 2 — Dynamic Obstacles**
 
-This is the single main README for the repository. Challenge-specific assets and evidence are stored in their respective folders.
+This top-level README provides the project overview. Each challenge also has its own README inside its folder, documenting its objective, controller, setup, results, and evidence.
 
 > **Current evidence status:** Challenge 1 evidence is documented in its folder. Challenge 2 now has a dedicated README and a transcribed partial terminal result summary. The two supplied Challenge 2 screenshots together confirm 10/10 laps for Ego and all three opponents. The user-provided Drive folder and YouTube reference are linked from the Challenge 2 README. Map preview and screenshot binary assets are being added to their referenced paths.
 
@@ -65,7 +65,7 @@ ros2 topic info /drive
 
 The topic names above are examples to inspect; confirm the actual topics in the running simulator.
 
-## 4. Challenge 1 — Static Obstacles
+## 4. Challenge 1 — Static Obstacles\n\nFor the dedicated setup, controller notes, per-lap results, and evidence checklist, see the [Challenge 1 README](challenge_1_static_obstacle/README.md).
 
 ### Objective
 
@@ -110,7 +110,7 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 
 
 
-## 5. Challenge 2 — Dynamic Obstacles
+## 5. Challenge 2 — Dynamic Obstacles\n\nFor the dedicated setup, controller notes, per-car results, and evidence checklist, see the [Challenge 2 README](challenge_2_dynamic_obstacle/README.md).
 
 ### Objective
 
