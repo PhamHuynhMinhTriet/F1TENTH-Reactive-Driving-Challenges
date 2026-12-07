@@ -44,7 +44,7 @@ The user-provided terminal summary was transcribed into [run_01_results.md](resu
 | Metric | Recorded result |
 |---|---:|
 | Laps completed | **10/10** |
-| Collision count | **0 (user-confirmed)** |
+| Collision count | **0** |
 | Best lap | **40.749 s — Round 5** |
 | Average lap | **41.170 s** |
 | Top speed | **11.82 m/s** |
