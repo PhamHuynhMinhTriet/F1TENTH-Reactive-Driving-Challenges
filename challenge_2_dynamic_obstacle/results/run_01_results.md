@@ -40,12 +40,32 @@ A terminal screenshot supplied by the user showing the four-car race summary. Th
 - Top speed shown: **5.00 m/s** for each displayed lap
 - Status shown: **COMPLETED**
 
+### Opponent 3
+
+| Round | Lap time (s) | Top speed (m/s) | Minimum speed (m/s) |
+|---:|---:|---:|---:|
+| 1 | 84.119 | 5.00 | 5.00 |
+| 2 | 84.132 | 5.00 | 5.00 |
+| 3 | 84.120 | 5.00 | 5.00 |
+| 4 | 84.120 | 5.00 | 5.00 |
+| 5 | 84.130 | 5.00 | 5.00 |
+| 6 | 84.140 | 5.00 | 5.00 |
+| 7 | 84.130 | 5.00 | 5.00 |
+| 8 | 84.119 | 5.00 | 5.00 |
+| 9 | 84.123 | 5.00 | 5.00 |
+| 10 | 84.117 | 5.00 | 5.00 |
+
+- Laps shown: **10/10**
+- Average lap: **84.125 s**
+- Top speed shown: **5.00 m/s** for each displayed lap
+- Status shown: **COMPLETED**
+
 ## Evidence limitations
 
-- Opponent 3's section is outside the screenshot's visible area. Do not infer its lap count or status from this image.
+- The first screenshot shows Ego, Opponent 1, and Opponent 2. A second screenshot now shows Opponent 3 at 10/10 laps.
 - The screenshot does not show collision detection / collision count.
 - The screenshot does not prove the initial 5 m spacing or successful overtaking.
 - The supplied YouTube URL is catalogued as a user-provided reference video; it is not assumed to be the user's own evaluation recording.
 - The Google Drive folder is catalogued as the user's supporting-file location. Its contents and reviewer permissions have not been independently verified.
 
-**Result classification: PARTIAL EVIDENCE — not enough to mark the official Challenge 2 as PASS.**
+**Result classification: FOUR-CAR LAP SUMMARY RECORDED.** The screenshots confirm 10/10 laps and the listed lap-time statistics for all four vehicles. They still do not establish collision-free completion, initial 5 m spacing, or successful overtaking, so the official Challenge 2 must remain pending those checks.
