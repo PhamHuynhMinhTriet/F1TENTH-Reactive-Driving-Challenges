@@ -141,7 +141,7 @@ The supplied terminal screenshot visibly reports:
 
 Ego's best lap in the screenshot is **67.380 s (Lap 9)**. The two screenshots document all four cars completing 10 laps, but do not show collision status, initial 5 m spacing, or overtaking count. Therefore, the official result remains **pending full task verification**.
 
-See the [detailed Challenge 2 results](challenge_2_dynamic_obstacle/results/run_01_results.md) and [Challenge 2 README](challenge_2_dynamic_obstacle/README.md).
+See the [detailed Challenge 2 results](challenge_2_dynamic_obstacle/results/run_01_results.md) and [Challenge 2 README](challenge_2_dynamic_obstacle/README.md). The submitted [four-car controller source](challenge_2_dynamic_obstacle/controller/dangoknhat.py) is also included.
 
 ## 6. Evidence and reproducibility
 
