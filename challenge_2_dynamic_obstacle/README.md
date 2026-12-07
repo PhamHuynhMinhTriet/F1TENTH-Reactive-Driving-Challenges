@@ -64,7 +64,7 @@ From a ROS 2 Humble environment with the required packages installed and the sim
 
 ```bash
 source /opt/ros/humble/setup.bash
-python3 controller/dangoknhat.py
+python3 controller/controller.py
 ```
 
 The script's default target is 10 laps per car. Its default Ego maximum speed is 6.0 m/s. Check the simulator topic names and parameters before running. The opponent odometry subscriptions monitor the opponent cars; this script does not publish control commands for those opponents.
