@@ -7,7 +7,7 @@ A ROS 2-based F1TENTH reactive-driving project for two competition tasks on the 
 
 This is the single main README for the repository. Challenge-specific assets and evidence are stored in their respective folders.
 
-> **Current evidence status:** Challenge 1 controller source, video link, Catalunya GIMP project file, and a user-reported 10-lap / zero-collision result summary are recorded. The user has re-uploaded the ROS bag, but its public share link has not yet been added to this repository. The PNG map preview is pending. Challenge 2 results are not yet available.
+> **Current evidence status:** Challenge 1 evidence is documented in its folder. Challenge 2 now has a dedicated README and a transcribed partial terminal result summary. The supplied Challenge 2 screenshot visibly confirms 10/10 laps for Ego, Opponent 1, and Opponent 2; Opponent 3 is not visible. The user-provided Drive folder and YouTube reference are linked from the Challenge 2 README. Map preview and screenshot binary assets still need to be committed to their referenced paths.
 
 ## 1. Project overview
 
@@ -115,56 +115,33 @@ The terminal summary and user confirmation support the recorded 10-lap, zero-col
 
 ### Objective
 
-Test the ego vehicle on the **Catalunya track** with **3 additional vehicles** acting as dynamic obstacles. The task description available for this project indicates a consecutive vehicle arrangement with **5 m spacing**, with the ego vehicle starting behind the other vehicles and required to overtake them.
+Test the ego vehicle on the **Catalunya track** with **3 additional vehicles** acting as dynamic obstacles. The task description available for this project indicates a consecutive vehicle arrangement with **5 m spacing**, with the ego vehicle starting behind the other vehicles and required to overtake them. Confirm exact requirements against the instructor's official handout.
 
-Confirm all exact lap, collision, and overtaking conditions against the instructor's official handout before treating a run as an official result.
+### Submitted assets
 
-### Submitted assets and implementation status
-
-| Item | Current status |
+| Item | Status / location |
 |---|---|
-| Track | Catalunya |
-| Dynamic obstacle vehicles | 3 required; test evidence not present in the repository |
-| Initial spacing | 5 m according to the available task description; confirm with official handout |
-| Overtaking controller source | Not present in the current repository tree |
-| Map / simulator configuration | Not uploaded |
-| Test video | Not uploaded |
-| ROS bag | Not uploaded |
-| Run metrics | Not available |
-
-### Controller behavior to document
-
-- Opponent detection and relative-position calculation
-- Approach and safe-following behavior
-- Passing-side selection
-- Overtaking maneuver and clearance checks
-- Return-to-racing-line behavior
-- Collision avoidance and fail-safe behavior
-- Lap counting and stopping conditions
-
-### Test procedure
-
-1. Launch Catalunya and all required vehicles.
-2. Set up the initial positions and spacing according to the official task.
-3. Start the ego controller and verify the required topics.
-4. Record overtakes, lap completion, and collision events.
-5. Save video and rosbag evidence for the attempt.
-6. Record the exact controller revision and simulator configuration.
+| Challenge 2 documentation | [Challenge 2 README](challenge_2_dynamic_obstacle/README.md) |
+| Catalunya map preview | [Challenge 2 maps folder](challenge_2_dynamic_obstacle/maps/) — preview file still needs to be committed |
+| Terminal race summary | [Challenge 2 screenshots folder](challenge_2_dynamic_obstacle/screenshots/) — screenshot file still needs to be committed |
+| Transcribed results | [Run 01 results](challenge_2_dynamic_obstacle/results/run_01_results.md) |
+| Supporting files / ROS bags | [User-provided Google Drive folder](https://drive.google.com/drive/folders/16x1dm8bYM-IT3xf_W5HoMsvuB2cmCxTc?hl=vi) — contents and reviewer access not independently verified |
+| Reference video | [User-provided YouTube video](https://youtu.be/YPHi864jd_c) — not assumed to be the user's own evaluated run |
 
 ### Results — Challenge 2
 
-| Metric | Verified result |
-|---|---|
-| Track | Catalunya |
-| Dynamic obstacle vehicles | 3 required |
-| Initial spacing | 5 m (subject to official handout confirmation) |
-| Overtakes completed | **Pending test evidence** |
-| Laps completed | **Pending test evidence** |
-| Collisions during the attempt | **Pending test evidence** |
-| Best lap time | **Not provided / not verified** |
-| Overall result | **Not yet tested / not verified** |
+The supplied terminal screenshot visibly reports:
 
-No successful Challenge 2 result is claimed until the run has been recorded and checked against the official rules.
+| Vehicle | Laps shown | Average lap |
+|---|---:|---:|
+| Ego | **10/10** | **68.089 s** |
+| Opponent 1 | **10/10** | **84.121 s** |
+| Opponent 2 | **10/10** | **84.124 s** |
+| Opponent 3 | Not visible | Not verified |
+
+Ego's best lap in the screenshot is **67.380 s (Lap 9)**. The screenshot does not show collision status, overtaking count, or the Opponent 3 summary. Therefore, this is **partial evidence**, not a verified official PASS.
+
+See the [detailed Challenge 2 results](challenge_2_dynamic_obstacle/results/run_01_results.md) and [Challenge 2 README](challenge_2_dynamic_obstacle/README.md).
 
 ## 6. Evidence and reproducibility
 
