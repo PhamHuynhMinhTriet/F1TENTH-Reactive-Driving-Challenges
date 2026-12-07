@@ -137,7 +137,7 @@ The supplied terminal screenshot visibly reports:
 | Ego | **10/10** | **68.089 s** |
 | Opponent 1 | **10/10** | **84.121 s** |
 | Opponent 2 | **10/10** | **84.124 s** |
-| Opponent 3 | Not visible | Not verified |
+| Opponent 3 | **10/10** | **84.125 s** |
 
 Ego's best lap in the screenshot is **67.380 s (Lap 9)**. The two screenshots document all four cars completing 10 laps, but do not show collision status, initial 5 m spacing, or overtaking count. Therefore, the official result remains **pending full task verification**.
 
