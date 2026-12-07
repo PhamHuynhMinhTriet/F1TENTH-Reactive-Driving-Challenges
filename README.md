@@ -82,7 +82,6 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Controller source | Uploaded: Disparity Extender + lap timer | [disparity_controller.py](challenge_1_static_obstacle/controller/disparity_controller.py) |
 | Run metrics | Terminal summary transcribed; zero collisions confirmed by the user | [Challenge 1 run results](challenge_1_static_obstacle/results/run_01_results.md) |
 
-**Evidence note:** The terminal output supplied by the user reports 10 completed laps. The user confirmed zero collisions for this run. The video and ROS bag should be retained to let the instructor independently review the attempt.
 
 ### Test procedure
 
@@ -109,7 +108,7 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Video evidence | [YouTube — Challenge 1 simulation](https://youtu.be/ssw7u7taKQ0) |
 | ROS bag evidence | [Google Drive ROS bags folder](https://drive.google.com/drive/folders/1_Rny1aLaqo3LQSjUIn4rqKoLQ-liZbA4) — access permission not independently verified |
 
-The terminal summary and user confirmation support the recorded 10-lap, zero-collision result. Before labeling the official task **PASS**, make sure the video / ROS bag demonstrates the required 5-static-obstacle configuration and the complete attempt.
+
 
 ## 5. Challenge 2 — Dynamic Obstacles
 
@@ -155,7 +154,6 @@ For every official attempt, preserve:
 - Lap count, collision status, overtaking count (for Challenge 2), and measured lap times
 - Logs or screenshots supporting the reported metrics
 
-For ROS bags and videos that are too large for normal GitHub uploads, use Git LFS or a shareable cloud-storage link. Check that the instructor can open the link without signing in to a private account.
 
 ## 7. Result reporting rules
 
