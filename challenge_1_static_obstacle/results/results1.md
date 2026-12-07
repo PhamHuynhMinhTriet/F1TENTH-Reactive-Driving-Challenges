@@ -13,6 +13,43 @@
 | Top speed (all rounds) | 11.82 m/s |
 | Static obstacle count | 5 required by the task; exact setup for this run not independently documented |
 
+## Track length and average-speed calculation
+
+### Catalunya track length
+
+The one-lap distance was calculated from the repository's Catalunya centerline waypoint file:
+
+- Source: `F1Tenth-Repository/src/waypoints/catalunya_centerline.csv`
+- Number of centerline points: 7,684
+- Sum of distances between consecutive `(x, y)` points: 499.114 m
+- Closing segment from the final point back to the first point: 0.085 m
+- **Calculated closed-loop centerline length: 499.200 m per lap**
+
+For consecutive points, the Euclidean segment length is:
+
+`d_i = sqrt((x_i - x_(i-1))^2 + (y_i - y_(i-1))^2)`
+
+The total closed-loop length is the sum of all consecutive segment lengths plus the final-to-first closing segment. The CSV coordinates are already expressed in meters, so the map YAML pixel resolution is not applied again.
+
+### Ego average speed
+
+The average speed is calculated using the centerline lap distance and the arithmetic mean of the 10 recorded lap times:
+
+`Average speed = (10 × lap distance) / (10-lap total time)`
+
+Equivalently, because the reported mean lap time is the arithmetic mean:
+
+`Average speed = 499.200 m / mean lap time`
+
+| Metric | Value |
+|---|---:|
+| Mean lap time (10 laps) | 41.170 s |
+| Distance per lap | 499.200 m |
+| Total distance (10 laps) | 4,992.000 m |
+| **Calculated Ego average speed** | **12.13 m/s (43.65 km/h)** |
+
+This is a calculated average based on the centerline distance, not a directly measured odometry-average speed. It assumes each completed lap corresponds to one traversal of the centerline length.
+
 ## Per-lap data
 
 | Round | Lap time (s) | Top speed (m/s) | Min speed (m/s) |
