@@ -1,0 +1,53 @@
+# Challenge 2 — Dynamic Obstacles
+
+## Objective
+
+Evaluate the ego vehicle on the Catalunya track with three additional vehicles acting as dynamic obstacles. The project task description currently available indicates a convoy-style initial arrangement with approximately 5 m spacing and the ego vehicle starting behind the opponents. Confirm the exact setup, passing requirements, and lap requirements against the instructor's official handout.
+
+## Repository assets
+
+| Asset | Location / link | Notes |
+|---|---|---|
+| Catalunya track map preview | [Catalunya map](maps/Catalunya_map.webp) | Track reference image supplied for this challenge. |
+| Race summary screenshot | [Four-car race summary](screenshots/challenge2_four_car_race_summary.png) | Terminal screenshot; visible portion contains Ego, Opponent 1, and Opponent 2. Opponent 3 is below the visible terminal area. |
+| Reference / demonstration video | [YouTube video](https://youtu.be/YPHi864jd_c) | User-provided reference link. Do not treat this as a recording of the user's own evaluated run unless verified. |
+| ROS bag / supporting files | [Google Drive folder](https://drive.google.com/drive/folders/16x1dm8bYM-IT3xf_W5HoMsvuB2cmCxTc?hl=vi) | User-provided folder. Reviewer access and its contents still need to be checked. |
+
+## Telemetry topics
+
+The four-car lap monitor subscribes to the following odometry topics:
+
+| Vehicle | ROS 2 topic |
+|---|---|
+| Ego | `/ego_racecar/odom` |
+| Opponent 1 | `/opp_racecar/odom` |
+| Opponent 2 | `/opp2_racecar/odom` |
+| Opponent 3 | `/opp3_racecar/odom` |
+
+The lap monitor records each vehicle's lap count and lap times independently. The Ego vehicle's reactive controller publishes the driving command; the opponent odometry subscriptions are used for monitoring and do not by themselves prove that the opponents are controlled by this node.
+
+## Recorded terminal summary
+
+The supplied screenshot shows:
+
+- Ego: 10/10 laps; best lap 67.380 s (Lap 9); average lap 68.089 s.
+- Opponent 1: 10/10 laps; average lap 84.121 s.
+- Opponent 2: 10/10 laps; average lap 84.124 s.
+- Opponent 3: not visible in the supplied screenshot; its completion status is not confirmed by this image.
+
+See [run 01 results](results/run_01_results.md) for the transcription and evidence limitations.
+
+## Evidence still required before claiming a complete Challenge 2 pass
+
+- A screenshot showing the full summary, including Opponent 3.
+- A video of the user's own complete evaluated run, if the linked YouTube video is only a reference.
+- A ROS bag from the same run, with relevant scan, drive, and all four odometry topics.
+- Evidence of the initial vehicle spacing and the required overtaking behavior.
+- Collision status and the official task's lap / completion criteria.
+- Controller source and exact launch command / parameters used for the evaluated run.
+
+Large ROS bag files should remain in cloud storage or Git LFS rather than being committed as ordinary Git blobs. Verify that the instructor can access the shared Drive folder without requesting private permissions.
+
+## Status
+
+**Partially documented — not yet marked PASS.** The screenshot supports the visible lap-time figures above, but does not show Opponent 3, collision status, or overtaking events.
