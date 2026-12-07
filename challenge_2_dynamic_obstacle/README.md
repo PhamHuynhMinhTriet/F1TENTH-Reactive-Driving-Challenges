@@ -50,7 +50,7 @@ Large ROS bag files should remain in cloud storage or Git LFS rather than being 
 
 ## 6. Controller source and overview
 
-The submitted four-car monitoring and Ego reactive-driving controller is stored at [`controller/dangoknhat.py`](controller/dangoknhat.py). It implements a Disparity Extender reactive controller for the Ego vehicle and independent lap timers for Ego plus three opponent odometry streams.
+The submitted four-car monitoring and Ego reactive-driving controller is stored at [`controller/dangoknhat.py`](controller/controller.py). It implements a Disparity Extender reactive controller for the Ego vehicle and independent lap timers for Ego plus three opponent odometry streams.
 
 ### ROS 2 interfaces
 
