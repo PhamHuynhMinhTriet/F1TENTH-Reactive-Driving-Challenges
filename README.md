@@ -100,7 +100,7 @@ Run on the **Catalunya track with 5 static obstacles** and complete **10 consecu
 | Static obstacles | 5 required by the task; exact setup in this run still needs evidence confirmation |
 | Required laps | 10 |
 | Laps in terminal summary | **10** |
-| Collisions during the attempt | **0 (confirmed by the user)** |
+| Collisions during the attempt | **0** |
 | Best lap | **40.749 s (Round 5)** |
 | Mean lap time | **41.170 s** |
 | Top speed | **11.82 m/s** |
