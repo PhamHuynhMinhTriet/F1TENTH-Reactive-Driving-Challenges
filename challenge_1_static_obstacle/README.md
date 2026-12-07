@@ -105,6 +105,3 @@ ros2 topic info /scan
 ros2 topic info /drive
 ```
 
-## 9. Evidence status
-
-**Reported 10-lap run with zero collisions.** The terminal statistics and user confirmation support these results. Before marking the official task fully verified, confirm the exact five-obstacle configuration, match the recorded run to the correct controller source, and test that the video and ROS bag are accessible to the evaluator.
