@@ -20,10 +20,10 @@ The four-car lap monitor subscribes to the following odometry topics:
 
 | Vehicle | ROS 2 topic |
 |---|---|
-| Ego | `/ego_racecar/odom` |
-| Opponent 1 | `/opp_racecar/odom` |
-| Opponent 2 | `/opp2_racecar/odom` |
-| Opponent 3 | `/opp3_racecar/odom` |
+| Ego | /ego_racecar/odom |
+| Opponent 1 | /opp_racecar/odom |
+| Opponent 2 | /opp2_racecar/odom |
+| Opponent 3 | /opp3_racecar/odom |
 
 The lap monitor records each vehicle's lap count and lap times independently. The Ego vehicle's reactive controller publishes the driving command; the opponent odometry subscriptions are used for monitoring and do not by themselves prove that the opponents are controlled by this node.
 
@@ -47,9 +47,34 @@ Using the 10-lap Ego mean time of 68.089 s:
 - Total Ego distance for 10 laps: 4,992.000 m
 - **Calculated Ego average speed: 7.33 m/s (26.39 km/h)**
 
-The calculation uses `average speed = 499.200 m / mean Ego lap time`. The CSV coordinates are already in meters; the map pixel resolution is not applied again. This is a calculated centerline-based average, not a direct odometry measurement. See [detailed calculation and results](results/results2.md).
+The calculation uses average speed = 499.200 m / mean Ego lap time. The CSV coordinates are already in meters; the map pixel resolution is not applied again. This is a calculated centerline-based average, not a direct odometry measurement. See [detailed calculation and results](results/results2.md).
 
-## 5. Evidence
+## 5. Opponent simulator configuration
+
+The three dynamic-obstacle vehicles are controlled internally by the F1TENTH Gym ROS bridge, not by the Ego reactive controller. The configuration used for this run is saved in [config/sim.yaml](config/sim.yaml).
+
+### Opponent parameters
+
+| Parameter | Value | Purpose |
+|---|---:|---|
+| opponent_namespaces | opp_racecar, opp2_racecar, opp3_racecar | ROS namespaces for the three opponent vehicles. |
+| opponent_scan_topics | opp_scan, opp2_scan, opp3_scan | LaserScan topics published for the opponents. |
+| opponent_start_indices | [144, 294, 444] | Initial waypoint indices for the three opponents. |
+| opponent_speed | 5.0 m/s | One shared fixed target speed for all three opponents (18.0 km/h). |
+| pure_pursuit_lookahead | 1.5 m | Lookahead distance used by the opponents' Pure Pursuit steering controller. |
+| wheelbase | 0.3302 m | Vehicle wheelbase used in the steering calculation. |
+| max_steer | 0.4189 rad | Steering-angle limit (approximately 24 degrees). |
+| num_agent | 4 | One Ego vehicle plus three opponents. |
+
+The bridge calculates each opponent's steering angle using Pure Pursuit and returns the shared opponent_speed as its speed command. Therefore, all three opponents use the same configured speed; the current configuration does **not** assign a different speed to each opponent. The measured odometry speed can vary slightly during simulation even though the requested speed is fixed.
+
+### Changing opponent speed
+
+Edit opponent_speed in config/sim.yaml. For example, changing it from 5.0 to 6.0 requests 6.0 m/s (21.6 km/h) for all three opponents. Restart the simulator bridge after changing the parameter so the new configuration is loaded.
+
+The configuration file contains absolute map and waypoint paths from the original Ubuntu machine. Update map_path and waypoint_csv to valid paths on another computer before launching the simulator.
+
+## 6. Evidence
 
 - A video of the user's own complete evaluated run, if the linked YouTube video is only a reference.
 - A ROS bag from the same run, with relevant scan, drive, and all four odometry topics.
@@ -59,15 +84,15 @@ The calculation uses `average speed = 499.200 m / mean Ego lap time`. The CSV co
 
 Large ROS bag files should remain in cloud storage or Git LFS rather than being committed as ordinary Git blobs. Verify that the instructor can access the shared Drive folder without requesting private permissions.
 
-## 6. Controller source and overview
+## 7. Ego controller source and overview
 
-The submitted four-car monitoring and Ego reactive-driving controller is stored at [`controller/dangoknhat.py`](controller/controller.py). It implements a Disparity Extender reactive controller for the Ego vehicle and independent lap timers for Ego plus three opponent odometry streams.
+The submitted four-car monitoring and Ego reactive-driving controller is stored at [controller/controller.py](controller/controller.py). It implements a Disparity Extender reactive controller for the Ego vehicle and independent lap timers for Ego plus three opponent odometry streams.
 
 ### ROS 2 interfaces
 
-- Subscribes to `/scan` for Ego reactive driving.
-- Subscribes to `/ego_racecar/odom`, `/opp_racecar/odom`, `/opp2_racecar/odom`, and `/opp3_racecar/odom` for per-car lap timing and speed statistics.
-- Publishes Ackermann drive commands to `/drive` for Ego only.
+- Subscribes to /scan for Ego reactive driving.
+- Subscribes to /ego_racecar/odom, /opp_racecar/odom, /opp2_racecar/odom, and /opp3_racecar/odom for per-car lap timing and speed statistics.
+- Publishes Ackermann drive commands to /drive for Ego only.
 
 ### Run instructions
 
@@ -78,6 +103,6 @@ source /opt/ros/humble/setup.bash
 python3 controller/controller.py
 ```
 
-The script's default target is 10 laps per car. Its default Ego maximum speed is 6.0 m/s. Check the simulator topic names and parameters before running. The opponent odometry subscriptions monitor the opponent cars; this script does not publish control commands for those opponents.
+The script's default target is 10 laps per car. Its default Ego maximum speed is 6.0 m/s. Check the simulator topic names and parameters before running. This script controls Ego only; the three opponents are controlled internally by the simulator bridge using the configuration described in Section 5.
 
 The uploaded source passed a Python syntax compilation check. This confirms syntax only, not a full simulator run or collision-free performance.
