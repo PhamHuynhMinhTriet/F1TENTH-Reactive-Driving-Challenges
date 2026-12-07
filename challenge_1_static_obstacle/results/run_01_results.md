@@ -31,7 +31,7 @@
 ## Evidence links
 
 - [Simulation video](https://youtu.be/ssw7u7taKQ0)
-- [ROS bag folder on Google Drive](https://drive.google.com/drive/folders/1_Rny1aLaqo3LQSjUIn4rqKoLQ-liZbA4) — the link is recorded, but public access has not been independently verified.
+- [ROS bag folder on Google Drive](https://drive.google.com/drive/folders/1_Rny1aLaqo3LQSjUIn4rqKoLQ-liZbA4) 
 
 ## Controller parameters reported for this run
 
