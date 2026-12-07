@@ -96,12 +96,6 @@ The one-lap distance was calculated from the repository's Catalunya centerline w
 - Closing segment from the final point back to the first point: 0.085 m
 - **Calculated closed-loop centerline length: 499.200 m per lap**
 
-For consecutive points, the Euclidean segment length is:
-
-`d_i = sqrt((x_i - x_(i-1))^2 + (y_i - y_(i-1))^2)`
-
-The total closed-loop length is the sum of all consecutive segment lengths plus the final-to-first closing segment. The CSV coordinates are already expressed in meters, so the map YAML pixel resolution is not applied again.
-
 ### Ego average speed
 
 The average speed is calculated using the centerline lap distance and the arithmetic mean of the 10 recorded Ego lap times:
