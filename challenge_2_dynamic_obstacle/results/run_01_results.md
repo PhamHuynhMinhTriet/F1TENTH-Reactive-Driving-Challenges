@@ -28,16 +28,40 @@ A terminal screenshot supplied by the user showing the four-car race summary. Th
 
 ### Opponent 1
 
+| Round | Lap time (s) | Top speed (m/s) | Minimum speed (m/s) |
+|---:|---:|---:|---:|
+| 1 | 84.119 | 5.00 | 5.00 |
+| 2 | 84.132 | 5.00 | 5.00 |
+| 3 | 84.120 | 5.00 | 5.00 |
+| 4 | 84.120 | 5.00 | 5.00 |
+| 5 | 84.120 | 5.00 | 5.00 |
+| 6 | 84.109 | 5.00 | 5.00 |
+| 7 | 84.130 | 5.00 | 5.00 |
+| 8 | 84.120 | 5.00 | 5.00 |
+| 9 | 84.120 | 5.00 | 5.00 |
+| 10 | 84.120 | 5.00 | 5.00 |
+
 - Laps shown: **10/10**
 - Average lap: **84.121 s**
-- Top speed shown: **5.00 m/s** for each displayed lap
 - Status shown: **COMPLETED**
 
 ### Opponent 2
 
+| Round | Lap time (s) | Top speed (m/s) | Minimum speed (m/s) |
+|---:|---:|---:|---:|
+| 1 | 84.130 | 5.00 | 5.00 |
+| 2 | 84.121 | 5.00 | 5.00 |
+| 3 | 84.120 | 5.00 | 5.00 |
+| 4 | 84.120 | 5.00 | 5.00 |
+| 5 | 84.120 | 5.00 | 5.00 |
+| 6 | 84.130 | 5.00 | 5.00 |
+| 7 | 84.119 | 5.00 | 5.00 |
+| 8 | 84.132 | 5.00 | 5.00 |
+| 9 | 84.119 | 5.00 | 5.00 |
+| 10 | 84.130 | 5.00 | 5.00 |
+
 - Laps shown: **10/10**
 - Average lap: **84.124 s**
-- Top speed shown: **5.00 m/s** for each displayed lap
 - Status shown: **COMPLETED**
 
 ### Opponent 3
